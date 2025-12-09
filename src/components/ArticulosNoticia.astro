@@ -1,0 +1,47 @@
+---
+
+const {imagen, titulo, enlace} = Astro.props;
+---
+
+<article>
+    <a href={enlace}>
+        <img src={imagen} alt="">
+    </a>
+    
+    <h1>
+
+       <a href={enlace}> {titulo}</a>
+    </h2>
+</article>
+
+            <style>
+
+
+              article {
+                  background-color: #f57900;
+                  padding: 15px;
+                  border-radius: 20px;
+              }
+
+              img {
+                max-width: 100%;
+                
+              }
+
+h1 {
+  font-size: 18px;
+  line-height: 24px;
+  text-align: center;
+  
+}
+
+
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+
+
+            </style>

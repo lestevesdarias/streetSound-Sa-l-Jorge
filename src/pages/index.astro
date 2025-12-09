@@ -1,0 +1,619 @@
+---
+import ArticulosNoticia from "../components/ArticulosNoticia.astro";
+import Carruselgrid from "../components/Carruselgrid.astro";
+import Carruselgridmerch from "../components/Carruselgridmerch.astro";
+import PagMa from "../layouts/PagMa.astro";
+
+
+
+const traerArticulo = await fetch('https://public-api.wordpress.com/wp/v2/sites/jorgeluisb091-wrinz.wordpress.com/posts?');
+
+const [articulo] = await traerArticulo.json();
+---
+
+
+<PagMa>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+</div>
+
+
+
+
+	<div id="grid-inicio">
+
+    <div id="nombre1">
+      <img src="../artistas.svg" alt="">
+    </div>
+
+     <div id="nombre2">
+    <img src="albumes.svg" alt="">
+  </div>
+  
+  <div id="nombre3">
+    <img src="titumerch.svg" alt="">
+  </div>
+
+  <div id="carrusel1">
+    
+
+    <swiper-container class="mySwiper" pagination="false" pagination-clickable="true" navigation="false" space-between="0"
+    centered-slides="true" autoplay-delay="2500" autoplay-disable-on-interaction="false">
+        <swiper-slide>
+          <img src="../dukilargo.jpg" alt="">
+        </swiper-slide>
+          <swiper-slide>
+          <img src="../quevedolargo.jpg" alt="">
+        </swiper-slide>
+          <swiper-slide>
+          <img src="../shawnlargo.jpg" alt="">
+        </swiper-slide>
+          <swiper-slide>
+          <img src="../sabrinalarga1.jpg" alt="">
+        </swiper-slide>
+          <swiper-slide>
+          <img src="../moralargo.jpg" alt="">
+        </swiper-slide>
+          <swiper-slide>
+          <img src="../emilialarga7.jpg" alt="">
+        </swiper-slide>
+       
+      </swiper-container>
+      </div>
+
+
+      <div id="carruselalbum">
+        
+         <swiper-container
+      class="mySwiper"
+      pagination="false"
+      pagination-clickable="true"
+      direction="vertical"
+      space-between="60"
+      slides-per-view="2"
+      mousewheel="true"
+    >
+      <swiper-slide>
+        <img src="../albumsabrina.jpg" alt="">
+      </swiper-slide>
+      <swiper-slide>
+        <img src="../albummora.png" alt="">
+      </swiper-slide>
+      <swiper-slide>
+        <img src="../albumquevedo.jpg" alt="">
+      </swiper-slide>
+      <swiper-slide>
+        <img src="../albumemilia.png" alt="">
+      </swiper-slide>
+      <swiper-slide>
+        <img src="../albumshawn.jpg" alt="">
+      </swiper-slide>
+      <swiper-slide>
+        <img src="../albumduki.jpeg" alt="">
+      </swiper-slide>
+  
+    </swiper-container>
+
+      </div>
+
+
+
+
+
+      <div id="carruselmerch">
+        
+        <swiper-container class="mySwiper" pagination="false" effect="coverflow" grab-cursor="true" centered-slides="true"
+    slides-per-view="3" coverflow-effect-rotate="50" coverflow-effect-stretch="0" coverflow-effect-depth="100"
+    coverflow-effect-modifier="1" coverflow-effect-slide-shadows="false">
+    <swiper-slide>
+      <img src="../merchmora.jpg" />
+    </swiper-slide>
+    <swiper-slide>
+      <img src="../merchemilia.jpg" />
+    </swiper-slide>
+    <swiper-slide>
+      <img src="../merchduki.jpg" />
+    </swiper-slide>
+    <swiper-slide>
+      <img src="../merchsabrina.jpg" />
+    </swiper-slide>
+    <swiper-slide>
+      <img src="merchshawn.jpg" />
+    </swiper-slide>
+    <swiper-slide>
+      <img src="merchquevedo.jpg" />
+    </swiper-slide>
+   
+  </swiper-container>
+      </div>
+
+
+
+
+
+  </div>
+	
+</PagMa>
+
+
+
+
+
+
+<div id="estructura-secundaria">
+
+ 
+
+        <div id="secartistas">
+        
+        </div>
+
+        <div id="tituloart">
+          <img src="../artistas.svg" alt="">
+        </div>
+      
+
+        <div id="contenedor-secundario">
+
+          
+            
+          <ArticulosNoticia imagen="../sabrinagrammy.jpg"  titulo="Éxito de Sabrina Carpenter en los Grammy 2025" enlace="/exito-de-sabrina-carpenter-en-los-grammys-2025"/>
+          <ArticulosNoticia imagen="../mora.jpg" titulo="¡Sorpresa! Mora, la estrella del género urbano, confirmado para LOS40 Music Awards Santander 2025" enlace="mora-la-estrella-del-urbano-confirmado-para-los-40-music-awards-2"/>
+          <ArticulosNoticia imagen="../quevedo3.jpg" titulo="Quevedo anuncia fechas de gira por Latinoamérica: ‘Estamos preparando un show increíble’ " enlace="quevedo-anuncia-fechas-de-gira-por-latinoamerica"/>
+          <ArticulosNoticia imagen="../emilia2.jpg" titulo="Emilia al borde de la explosión global: Cómo la estrella pop argentina se prepara para la internacionalización" enlace="emilia-al-borde-de-la-explosion-global"/>
+          <ArticulosNoticia imagen="../shawn.jpg" titulo="El esperado retorno de Shawn Mendes a España" enlace="el-esperado-retorno-de-shawn-mendes-a-espana"/>
+          <ArticulosNoticia imagen="../duki.jpeg" titulo="Duki retratará su camino en la música a través de un documental" enlace="duki-retratara-su-camino-en-la-musica-a-traves-de-un-documental"/>
+
+
+            </div>
+
+
+
+
+    </div>
+
+
+
+
+<div id="estructura-terciaria">
+
+
+        <div id="tituloalb">
+         
+        </div>
+
+        <div id="albletras">
+          <img src=".//albumes.svg" alt="">
+        </div>
+
+
+    <div id="contenedor-terciario">
+
+      
+          
+            
+          <Carruselgrid>
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+  </div>
+
+
+
+<div id="estructura-cuatro">
+
+        <div id="secmerch">
+        
+        </div>
+
+        <div id="titulomerch">
+          <img src="../titumerch.svg" alt="">
+        </div>
+      
+
+        <div id="contenedor-cuatro">
+
+          
+            
+          <Carruselgridmerch>
+
+
+            </div>
+
+
+
+
+    </div>
+
+
+
+
+<style>
+
+
+
+#nombre1 {
+  grid-column: 1/4;
+  grid-row: 1/2;
+  
+  align-self: center;
+}
+
+
+#nombre2 {
+  grid-column: 9/12;
+  grid-row: 1/2;
+  
+  align-self: center;
+
+  
+
+  
+}
+
+#nombre3 {
+  grid-column: 1/3;
+  grid-row: 9/13;
+  
+  align-self: normal;
+  margin: 12px;
+  
+  
+transform: rotate(-90deg);
+  
+}
+
+#grid-inicio {
+  height: calc(100vh - 100px);
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+   grid-template-rows: repeat(12, 1fr);
+}
+
+
+
+#carrusel1 {
+    
+  grid-column: 1/8;
+  grid-row: 2/8;
+
+   swiper-container {
+      width: 100%;
+      height: 100%;
+      
+    }
+
+    
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 20px;
+      
+      object-fit: cover;
+    
+    }
+
+
+}
+
+#carruselalbum {
+  grid-column: 9/12;
+  grid-row: 2/13;
+
+  body {
+        position: relative;
+        height: 100%;
+      }
+
+      swiper-container {
+        width: 100%;
+        height: 100%;
+      }
+
+      
+
+      swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 20px;
+        border-color: #eb4e1a;
+     
+      }
+
+  
+}
+
+
+
+
+
+      #carruselmerch {
+
+        grid-column: 1/8;
+  grid-row: 9/13;
+overflow: 
+
+  body {
+        position: relative;
+        height: 100%;
+      }
+
+    
+
+      swiper-container {
+        width: 80%;
+        padding-top: 5px;
+        padding-bottom: 50px;
+      }
+
+      swiper-slide {
+        background-position: center;
+        background-size: cover;
+        width: 300px;
+        height: 300px;
+      }
+
+      swiper-slide img {
+        display: block;
+        width: 100%;
+        
+      }
+        
+      }
+
+
+      #estructura-secundaria {
+        display: grid;
+        grid-template-columns: 150px 1fr 1050px 1fr;
+        grid-template-rows: auto;
+
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+
+
+      
+
+    }
+
+    
+
+    
+
+ 
+    #contenedor-secundario {
+
+        grid-column: 3/4;
+    grid-row: 2/3;
+   
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    color: aliceblue;
+    gap: 30px;
+    
+    }
+
+
+    #secartistas {
+        z-index: 2;
+      margin-block: 40px;
+      padding: 120px;
+      width: 100%;
+      
+      
+      
+background: #F57900;
+background: linear-gradient(90deg, rgba(245, 121, 0, 1) 0%, rgba(225, 65, 19, 1) 67%);
+      box-sizing: border-box;
+
+      
+      
+   img {
+    max-width: 1050px;
+    margin: auto;
+    
+   }
+
+        grid-column: 1/5;
+        grid-row: 1/2;
+      
+    }
+
+
+    #tituloart {
+      grid-row: 1/2;
+      grid-column: 3/4;
+      align-self: center;
+      z-index: 3;
+      
+    }
+
+
+      
+
+
+
+    #estructura-terciaria {
+        display: grid;
+        grid-template-columns: 150px 1fr 1050px 1fr;
+        grid-template-rows: auto;
+        
+
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-size: smaller;
+  font-style: normal;
+  
+    }
+
+    
+#secalbum {
+
+
+width: 100%;
+        
+        
+        grid-column: 1/5;
+        grid-row: auto;
+
+
+
+}
+
+
+
+#albletras {
+  grid-column: 3/4;
+  z-index: 3;
+  grid-row: 1/2;
+  align-self: center;
+}
+
+
+#tituloalb {
+      grid-row: 1/2;
+      grid-column:1/5;
+      margin-block: 40px;
+      padding: 120px;
+      width: 100%;
+      z-index: 2;
+      
+      
+background: #F57900;
+background: linear-gradient(90deg, rgba(245, 121, 0, 1) 0%, rgba(225, 65, 19, 1) 67%);
+      box-sizing: border-box;
+      
+   img {
+    max-width: 1050px;
+    margin: auto;
+   }
+}
+
+
+    #contenedor-terciario {
+
+        grid-column: 3/4;
+    grid-row: 2/3;
+   
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    color: aliceblue;
+    gap: 30px;
+    
+    }
+
+
+
+
+
+
+    #estructura-cuatro {
+        display: grid;
+        grid-template-columns: 150px 1fr 1050px 1fr;
+        grid-template-rows: auto;
+
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+
+
+      
+
+    }
+
+    
+
+    
+
+ 
+    #contenedor-cuatro {
+
+        grid-column: 3/4;
+    grid-row: 2/3;
+   
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    color: aliceblue;
+    gap: 30px;
+    
+    }
+
+
+    #secmerch {
+        z-index: 2;
+      margin-block: 40px;
+      padding: 120px;
+      width: 100%;
+      
+      
+      
+background: #F57900;
+background: linear-gradient(90deg, rgba(245, 121, 0, 1) 0%, rgba(225, 65, 19, 1) 67%);
+      box-sizing: border-box;
+
+      
+      
+   img {
+    max-width: 1050px;
+    margin: auto;
+    
+   }
+
+        grid-column: 1/5;
+        grid-row: 1/2;
+      
+    }
+
+
+    #titulomerch {
+      grid-row: 1/2;
+      grid-column: 3/4;
+      align-self: center;
+      z-index: 3;
+      
+    }
+
+
+
+
+</style>

@@ -1,0 +1,62 @@
+---
+import ArticulosNoticia from "../components/ArticulosNoticia.astro";
+
+
+
+const traerMerch = await fetch('https://public-api.wordpress.com/wp/v2/sites/jorgeluisb091-wrinz.wordpress.com/posts?categories=187779');
+const jsonMerch = await traerMerch.json();
+
+
+
+
+
+
+
+---
+
+
+<div id="carruselm">
+    
+
+    <swiper-container class="mySwiper" navigation="false" space-between="30" slides-per-view="3" autoplay-delay="2000">
+
+
+
+   {
+    jsonMerch.map((articulo:any) => (
+        <swiper-slide>
+            <ArticulosNoticia titulo={articulo?.title?.rendered} sumario= {articulo?.excerpt?.rendered} imagen= {articulo?.jetpack_featured_media_url} enlace={articulo?.slug}/>
+        </swiper-slide>
+    ))
+
+    
+   }
+
+
+   
+    
+
+
+  </swiper-container>
+
+</div>
+
+
+
+
+
+
+<style>
+
+    #carruselm{
+        grid-column: 1/4;
+        
+    }
+
+
+  h2 {
+    color: white;
+    
+  }
+
+</style>

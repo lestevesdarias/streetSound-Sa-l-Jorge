@@ -1,0 +1,277 @@
+---
+import PagMa from "../layouts/PagMa.astro";
+const {slug} = Astro.params;
+
+
+const traerArticulo = await fetch('https://public-api.wordpress.com/wp/v2/sites/jorgeluisb091-wrinz.wordpress.com/posts?slug='+slug);
+
+const [articulo] = await traerArticulo.json();
+---
+
+<PagMa>
+    
+    
+<div id="articulow" set:html={articulo?.content?.rendered}></div>
+
+
+</PagMa>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+
+
+#articulow {
+    grid-template-columns: 150px 1fr 1050px 1fr;
+    grid-template-rows: 100px auto;
+
+
+
+
+    grid-column: 3/4;
+
+    grid-row: 2/3;
+
+    p {
+        color: white;
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 24px;
+  
+    }
+
+
+
+    h4{
+
+color: white;
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 24px;
+text-align: left;
+
+    }
+
+
+
+
+figure.wp-block-image.is-style-default img.wp-image-175 {
+    width: 1050px;
+    height: auto; 
+    margin: 0 auto;
+}
+
+
+figure.wp-block-image {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.wp-block-image img {
+    
+    width: 1050px;
+    height: auto !important; 
+    
+
+    display: block !important; 
+    margin: 0 auto !important;
+}
+
+.mi-album-duki img {
+
+    width: 1050px !important; 
+    
+   
+    height: auto !important;
+
+    }
+
+
+.wp-image-91 {
+
+    width: 500px !important; 
+   
+   
+    height: auto !important;
+
+    }
+
+    figure.wp-block-image.is-resized  {
+   
+    float: right !important; 
+    
+    
+    margin-left: 20px !important; 
+
+    margin-right: 0 !important;
+}
+
+
+.wp-image-117 {
+
+    width: 500px !important; 
+   aling
+   
+    height: auto !important;
+
+    }
+
+    .wp-image-88 {
+
+    width: 500px !important; 
+   aling
+   
+    height: auto !important;
+
+    }
+
+    
+.wp-image-103 {
+
+    width: 500px !important; 
+   aling
+   
+    height: auto !important;
+
+    }
+    
+
+
+.wp-image-107 {
+
+    width: 500px !important; 
+   aling
+   
+    height: auto !important;
+
+    }
+
+
+
+.wp-image-111 {
+
+    width: 500px !important; 
+   aling
+   
+    height: auto !important;
+
+    }
+
+
+
+
+
+
+
+h6 {
+    color: white;
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 1.5em;
+  align-self: center;
+  justify-self: center;
+}
+
+h5{
+    color: white;
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.0em;
+  align-self: center;
+  justify-self: center;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    
+}
+    h2 {
+        color: white;
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 2.5em;
+  align-self: center;
+  
+    }
+
+
+    li {
+        color: white;
+        font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 0.9em;
+  line-height: 24px;
+  margin-bottom: 10px;
+
+
+    }
+
+   
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>

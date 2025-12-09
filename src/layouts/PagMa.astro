@@ -1,0 +1,227 @@
+---
+import Mp3Final from "../components/Mp3final.astro";
+
+
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>StreetSounds Oficial</title>
+        
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+	</head>
+	<body>
+
+
+<div id="estructura-principal">
+
+
+        <div id="cabezal">
+            
+
+        </div>
+
+        <div id="mp3def">
+			    <Mp3Final/>
+			</div>
+
+
+        <div id="contenedorcabezaldos">
+            
+        
+
+        <div id="griddos">
+            <div id="buscador">
+                <img src="../barra.svg"  alt="">
+            </div>
+
+            <div id="patineta">
+                <img src="../patinetasi.svg"  alt="">
+            </div>
+
+            <div id="instagram">
+                <a href="https://www.instagram.com/tumusicahoy/?hl=es" target="_blank">
+                <img src="../ig_1.svg" alt="">
+                </a>
+            </div>
+
+            <div id="twitter">
+                <a href="https://x.com/TuMusicaHoy_OK" target="_blank">
+                <img src="../xtwitter.svg" alt="">
+                </a>
+            </div>
+
+
+        </div>
+
+        </div>
+
+
+
+
+
+        <div id="contenedor">
+            <slot/>
+        </div>
+
+        
+
+
+    </div>
+
+
+
+
+
+
+
+
+    
+
+
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+        
+
+	</body>
+</html>
+
+
+
+
+<style>
+
+    body {
+        background-color: rgb(0, 0, 0);
+		margin: 0;
+    }
+
+
+
+	 #estructura-principal {
+        display: grid;
+        grid-template-columns: 150px 1fr 1050px 1fr;
+        grid-template-rows: 100px auto;
+
+    }
+
+
+
+
+    
+
+
+    
+
+
+
+	#cabezal {
+        grid-column: 1/2;
+        height: 100vh;
+        background: url('../textura.svg');
+        background-size: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+        padding-top: 100px;
+            position: fixed;
+    width: 150px;
+    box-sizing: border-box;
+
+ 
+    }
+
+     
+    #mp3def {
+        z-index: 3;
+         grid-column: 1/2;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+        padding-top: 100px;
+            position: fixed;
+    width: 150px;
+    box-sizing: border-box;
+    }
+
+    #contenedorcabezaldos {
+        grid-column: 3/4;
+        
+
+    
+
+    }
+
+#contenedor{
+    grid-column: 3/4;
+    grid-row: 2/3;
+   
+}
+
+
+
+
+	
+
+    img {
+        max-width: 100%;
+    }
+
+
+
+    #griddos {
+        height: 100px;
+        display: grid;
+  grid-template-columns: repeat(11, 1fr);
+   grid-template-rows: repeat(1, 1fr);
+    }
+
+
+   #buscador {
+    grid-column: 1/6;
+    grid-row: 1/2;
+    align-self: center;
+    width: 120%;
+   }
+
+   #patineta {
+    grid-column: 5/8;
+    grid-row: 1/2;
+    z-index: 1;
+    align-self: center;
+    justify-self: center;
+    width: 80%;
+    
+   }
+
+   #instagram {
+    grid-column: 8/10;
+    grid-row: 1/2;
+    align-self: center;
+    justify-self: center;
+    width: 90%;
+   }
+
+
+
+   #twitter {
+    grid-column: 10/12;
+    grid-row: 1/2;
+    align-self: center;
+    width: 90%;
+    justify-self: center;
+   }
+
+
+
+html {
+    scroll-behavior: smooth;
+
+}
+</style>
